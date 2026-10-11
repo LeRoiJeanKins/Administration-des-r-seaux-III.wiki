@@ -115,4 +115,17 @@ https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.7.0-amd64-ne
 
 <img width="786" height="480" alt="image" src="https://github.com/user-attachments/assets/4fbff092-b467-45f7-900d-26e16f7bfbdc" />
 
+## Validation 
+
+<img width="1888" height="657" alt="image" src="https://github.com/user-attachments/assets/cfa93229-4631-4680-817e-87f489713748" />
+<img width="1418" height="530" alt="image" src="https://github.com/user-attachments/assets/639716d3-5e82-415a-aca1-ec72016d0546" />
+<img width="834" height="636" alt="image" src="https://github.com/user-attachments/assets/e77f86b7-0dd3-484b-a607-01fec012f7df" />
+<img width="972" height="575" alt="image" src="https://github.com/user-attachments/assets/65eab59f-05da-4594-9000-aa3f8ad30896" />
+<img width="1909" height="979" alt="image" src="https://github.com/user-attachments/assets/ca4999b0-2dac-46c1-a902-5e45e591a4ee" />
+
+
+
+
+
+
 
