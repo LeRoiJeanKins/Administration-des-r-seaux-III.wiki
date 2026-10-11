@@ -91,7 +91,7 @@ Identified the correct interface by checking MAC address in Hardware tab (stuMgm
 ## Proxmox Configuration
 
 ### Startup
-
+https://172.31.80.9:8006
 ### Bridge
 
 ### ZFS 
