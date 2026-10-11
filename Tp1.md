@@ -68,3 +68,33 @@ We enabled DHCP on OPT2:
 ### Confirmation
 
 <img width="1103" height="339" alt="image" src="https://github.com/user-attachments/assets/699f5fbd-a0a7-4e4c-abb1-8fbb49c63b3c" />
+
+## Proxmox Installation
+
+### Startup
+
+We started the `hyps0901` VM from `https://hyp-01.lab.ephec-ti.be`and selected the `graphical installation option`.
+
+### Installation Configuration
+
+We selected the 8GB disk for the system installation.
+
+We configured the network settings:
+
+Identified the correct interface by checking MAC address in Hardware tab (stuMgm interface)
+* Hostname: hyps0901.lab.ephec-ti.be
+* IP: 172.31.80.9/24
+* Gateway: 172.31.80.254
+* DNS: 172.31.80.254
+<img width="910" height="283" alt="image" src="https://github.com/user-attachments/assets/f72a80a1-8cdf-409e-bc27-61b5ce2cd6b7" />
+
+## Proxmox Configuration
+
+### Startup
+
+### Bridge
+
+### ZFS 
+<img width="782" height="582" alt="image" src="https://github.com/user-attachments/assets/56ce9c84-b3b6-4970-b283-4da8e3d60b8e" />
+
+
