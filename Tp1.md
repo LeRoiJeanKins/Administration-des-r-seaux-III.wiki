@@ -91,10 +91,20 @@ Identified the correct interface by checking MAC address in Hardware tab (stuMgm
 ## Proxmox Configuration
 
 ### Startup
-https://172.31.80.9:8006
+We accessed Proxmox GUI at `https://172.31.80.9:8006` using `root` as the user and `je suis l'hyperviseur.` as the password.
+
 ### Bridge
 
+We created a bridge named `vmnets`:
+* No IP address 
+* VLAN aware: enabled
+* Bridge port: interface connected to stuVmNet (stu01)
+* Applied configuration changes
+<img width="590" height="270" alt="image" src="https://github.com/user-attachments/assets/e9f4df86-9b4d-4fc2-9384-acceb0cd4fa4" />
+
 ### ZFS 
+We created a ZFS pool in Mirror using the two available disks.
+
 <img width="782" height="582" alt="image" src="https://github.com/user-attachments/assets/56ce9c84-b3b6-4970-b283-4da8e3d60b8e" />
 
 
