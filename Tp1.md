@@ -107,4 +107,12 @@ We created a ZFS pool in Mirror using the two available disks.
 
 <img width="782" height="582" alt="image" src="https://github.com/user-attachments/assets/56ce9c84-b3b6-4970-b283-4da8e3d60b8e" />
 
+### ISO
+
+We downloaded the Debian ISO:
+
+https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.7.0-amd64-netinst.iso
+
+<img width="786" height="480" alt="image" src="https://github.com/user-attachments/assets/4fbff092-b467-45f7-900d-26e16f7bfbdc" />
+
 
