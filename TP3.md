@@ -15,6 +15,7 @@ This lab focuses on deploying and configuring a complete **Active Directory** in
 
 ### Storage Issue and Resolution
 > **[TODO]** Documenter l'état du stockage (`local`, `ZFS`, `LVM-SAN`) sur `hyps0901` avant de télécharger les ISOs (Windows Server 2025 et VirtIO) et toute éventuelle adaptation effectuée.
+<img width="1915" height="902" alt="image" src="https://github.com/user-attachments/assets/003c7d5c-1aea-4d69-9e39-803a2ad82fed" />
 
 ### Creating Directory Storage (if needed)
 We need two ISOs for this lab:
