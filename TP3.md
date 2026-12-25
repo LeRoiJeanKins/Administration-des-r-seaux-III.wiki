@@ -14,7 +14,7 @@ This lab focuses on deploying and configuring a complete **Active Directory** in
 ## Prerequisites and Storage Configuration
 
 ### Storage Issue and Resolution
-> **[TODO]** Documenter l'état du stockage (`local`, `ZFS`, `LVM-SAN`) sur `hyps0901` avant de télécharger les ISOs (Windows Server 2025 et VirtIO) et toute éventuelle adaptation effectuée.
+
 <img width="1915" height="902" alt="image" src="https://github.com/user-attachments/assets/003c7d5c-1aea-4d69-9e39-803a2ad82fed" />
 
 ### Creating Directory Storage (if needed)
@@ -23,6 +23,7 @@ We need two ISOs for this lab:
 - **VirtIO drivers for Windows (`virtio-win.iso`)**: `https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso`
 
 *(Placeholder: `![ISO Storage Configuration](screenshots/lab3_iso_storage.png)`)*
+<img width="1910" height="676" alt="image" src="https://github.com/user-attachments/assets/8cfee6e3-a692-4a3e-a155-d2deed948c33" />
 
 ### Virtual Machine Creation
 - **Node:** `hyps0901`
